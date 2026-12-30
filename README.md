@@ -1,14 +1,24 @@
-# Quest Genius
+# Quest-Genius
+
+**AI personalised STEM learning platform for 50K+ students.**
+
+Handwritten answer evaluation with instant, curriculum based feedback. Users scored 11% higher than tuition peers and 18% higher than school only students in a quasi-experimental study.
+
+- Paper: [EDM 2025, Palermo](https://educationaldatamining.org/edm2025/proceedings/2025.EDM.poster-demo-papers.286/index.html)
+- Author: [Vijay Prakash](https://github.com/Vijaymax55), IIT Bombay '23, MIT MicroMasters
+- Topics: AI in education, intelligent tutoring, OCR, learning analytics
+
+---
 
 An AI-powered NCERT learning platform that helps Class 8–10 students with topic summaries, AI-generated question papers, and automated assessment evaluation.
 
 ## Features
 
-- **Topic Summarizer** — Generates structured, easy-to-understand summaries for any NCERT chapter and topic
-- **AI Chatbot** — Answers student questions based on NCERT content
-- **Assessment Generator** — Creates question papers with MCQs, fill-in-the-blanks, and short answer questions
-- **Auto Evaluation** — Evaluates handwritten answer sheets uploaded as images using OCR and GPT feedback
-- **PDF Export** — Download question papers and answer keys as PDFs
+- **Topic Summarizer** - Generates structured, easy-to-understand summaries for any NCERT chapter and topic
+- **AI Chatbot** - Answers student questions based on NCERT content
+- **Assessment Generator** - Creates question papers with MCQs, fill-in-the-blanks, and short answer questions
+- **Auto Evaluation** - Evaluates handwritten answer sheets uploaded as images using OCR and GPT feedback
+- **PDF Export** - Download question papers and answer keys as PDFs
 
 ## Tech Stack
 
@@ -40,11 +50,11 @@ Quest-Genius/
 
 ## Prerequisites
 
-- **uv** — installs Python 3.12 and all Python packages for you:
+- **uv** - installs Python 3.12 and all Python packages for you:
   ```bash
   curl -LsSf https://astral.sh/uv/install.sh | sh
   ```
-- **Tesseract OCR** — a system program used to read handwritten answer sheets. It is **not** a Python package, so `uv sync` does not install it:
+- **Tesseract OCR** - a system program used to read handwritten answer sheets. It is **not** a Python package, so `uv sync` does not install it:
   ```bash
   # macOS
   brew install tesseract
@@ -52,7 +62,7 @@ Quest-Genius/
   # Ubuntu / Debian
   sudo apt install tesseract-ocr
   ```
-- **An OpenAI API key** — from https://platform.openai.com/api-keys
+- **An OpenAI API key** - from https://platform.openai.com/api-keys
 
 ## Setup
 
@@ -91,7 +101,7 @@ Generate a `SECRET_KEY` with:
 uv run python -c "import secrets; print(secrets.token_hex(32))"
 ```
 
-`.env` is git-ignored — never commit it.
+`.env` is git-ignored - never commit it.
 
 ### 4. Run the app
 
