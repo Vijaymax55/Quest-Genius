@@ -10,6 +10,24 @@ Handwritten answer evaluation with instant, curriculum based feedback. Users sco
 
 ---
 
+## How it works
+
+```mermaid
+flowchart LR
+    A[Student writes answer] --> B[OCR and LLM evaluation]
+    B --> C[Instant feedback]
+    C --> D[Adaptive next question]
+    D --> A
+    B --> E[Teacher dashboard and learning analytics]
+```
+
+## Demo and screenshots
+
+Live demo link will be added here after deployment. Until then, run locally from the instructions below.
+
+<!-- Screenshot: add docs/screenshot-home.png and uncomment the line below -->
+<!-- ![Quest-Genius home](docs/screenshot-home.png) -->
+
 An AI-powered NCERT learning platform that helps Class 8–10 students with topic summaries, AI-generated question papers, and automated assessment evaluation.
 
 ## Features
